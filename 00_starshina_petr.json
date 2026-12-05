@@ -1,0 +1,1362 @@
+{
+    "_comment": "Квестовик «Старшина Пётр» и его задания. Пустые QuestStarts/QuestEnds значат «выдаёт и принимает всё из Quests».",
+    "Npc": {
+        "Name": "Старшина Пётр",
+        "ClassName": "SurvivorM_Mirek",
+        "Position": [
+            7247.52001953125,
+            253.41000366210938,
+            6983.31005859375
+        ],
+        "Orientation": -44.900001525878909,
+        "Attachments": [
+            "TTsKOJacket_Camo",
+            "TTSKOPants",
+            "CombatBoots_Black",
+            "Ushanka_Black"
+        ],
+        "QuestStarts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            101,
+            102,
+            103,
+            104,
+            201,
+            202
+        ],
+        "QuestEnds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            101,
+            102,
+            103,
+            104,
+            201,
+            202
+        ],
+        "HideUnavailableQuests": 0,
+        "CanCancelQuest": 1,
+        "Greeting": "Живой добрался — уже молодец. Работа есть, глянь список.",
+        "Portrait": ""
+    },
+    "Quests": [
+        {
+            "Id": 1,
+            "Title": "Проредить заражённых",
+            "Description": "Убей несколько заражённых поблизости — любым оружием.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "",
+            "Targets": [
+                {
+                    "type": "Infected",
+                    "types": [],
+                    "questType": 1,
+                    "count": 5,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Убить заражённых",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "TacticalBaconCan",
+                    "count": 2,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [
+                {
+                    "Title": "Патроны",
+                    "Rewards": [
+                        {
+                            "type": "Ammo_762x39",
+                            "count": 2,
+                            "extra": "20",
+                            "conditions": [
+                                0,
+                                -1
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "Title": "Аптечка",
+                    "Rewards": [
+                        {
+                            "type": "BandageDressing",
+                            "count": 3,
+                            "extra": "",
+                            "conditions": [
+                                0,
+                                -1
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "Title": "Полевой паёк",
+                    "Rewards": [
+                        {
+                            "type": "SodaCan_Cola",
+                            "count": 2,
+                            "extra": "",
+                            "conditions": [
+                                0,
+                                -1
+                            ]
+                        },
+                        {
+                            "type": "PeachesCan",
+                            "count": 2,
+                            "extra": "",
+                            "conditions": [
+                                0,
+                                -1
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Заражённые совсем обнаглели. Проредь их, боец.",
+            "DialogActive": "Ну что, укладываешь их?",
+            "DialogEnd": "Чисто сработано. Выбирай, чем тебя отблагодарить.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 2,
+            "Title": "Принеси воды",
+            "Description": "Людям нужна чистая вода. Бутылка не хуже Worn и не пустая.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "",
+            "Targets": [
+                {
+                    "type": "WaterBottle",
+                    "types": [],
+                    "questType": 2,
+                    "count": 1,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Принести бутылку воды",
+                    "conditions": [
+                        1,
+                        20
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "Nail",
+                    "count": 1,
+                    "extra": "70",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Принеси бутылку воды — и мы в расчёте.",
+            "DialogActive": "Воду нашёл?",
+            "DialogEnd": "Вот спасибо. Держи гвозди.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 3,
+            "Title": "Накопить гвоздей",
+            "Description": "Покажи, что умеешь запасаться. Гвозди останутся при тебе.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "",
+            "Targets": [
+                {
+                    "type": "Nail",
+                    "types": [],
+                    "questType": 3,
+                    "count": 50,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Иметь при себе 50 гвоздей",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "Hammer",
+                    "count": 1,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Нужны руки, у которых всегда есть гвозди. Набери полсотни.",
+            "DialogActive": "Полсотни гвоздей при себе — и приходи.",
+            "DialogEnd": "Запасливый — уважаю. Держи молоток.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 4,
+            "Title": "Смастери факел",
+            "Description": "Ночью без света — беда. Скрафть факел.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "",
+            "Targets": [
+                {
+                    "type": "Torch",
+                    "types": [],
+                    "questType": 4,
+                    "count": 1,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Скрафтить факел",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "Matchbox",
+                    "count": 1,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Сделай факел — покажи, что руки растут откуда надо.",
+            "DialogActive": "Факел готов?",
+            "DialogEnd": "Вот теперь ты при свете. Держи спички.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 5,
+            "Title": "Тихая охота",
+            "Description": "Налови рыбы. Любая сойдёт.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "",
+            "Targets": [
+                {
+                    "type": "",
+                    "types": [],
+                    "questType": 5,
+                    "count": 2,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Поймать рыбу",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "Hook",
+                    "count": 1,
+                    "extra": "5",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Река прокормит терпеливого. Налови пару рыбин.",
+            "DialogActive": "Клюёт?",
+            "DialogEnd": "С уловом! Держи крючки.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 101,
+            "Title": "Ежедневно: патруль у порта",
+            "Description": "Каждый день заражённые подтягиваются к лагерю заново. Пройдись и проредь их.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "daily",
+            "Targets": [
+                {
+                    "type": "Infected",
+                    "types": [],
+                    "questType": 1,
+                    "count": 15,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Убить заражённых",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "money",
+                    "count": 2000,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "BandageDressing",
+                    "count": 2,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Утренний обход, боец. Пятнадцать тварей — и лагерь спит спокойно.",
+            "DialogActive": "Патруль не закончен, пока они шатаются у забора.",
+            "DialogEnd": "Чисто. Завтра опять придут — приходи и ты.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 102,
+            "Title": "Ежедневно: вода для лагеря",
+            "Description": "Лагерю каждый день нужна вода. Две бутылки не хуже Worn и хотя бы наполовину полные.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "daily",
+            "Targets": [
+                {
+                    "type": "WaterBottle",
+                    "types": [],
+                    "questType": 2,
+                    "count": 2,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Принести бутылки воды",
+                    "conditions": [
+                        1,
+                        50
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "money",
+                    "count": 1500,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "TacticalBaconCan",
+                    "count": 1,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Бочка опять пустая. Принеси две бутылки воды.",
+            "DialogActive": "Полупустые не неси — людям пить нечего.",
+            "DialogEnd": "Хватит до вечера. Держи паёк.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 103,
+            "Title": "Ежедневно: свет на ночь",
+            "Description": "Ночные посты сидят без света. Скрафть факел из тряпки и палки.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "daily",
+            "Targets": [
+                {
+                    "type": "Torch",
+                    "types": [],
+                    "questType": 4,
+                    "count": 1,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Скрафтить факел",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "money",
+                    "count": 1000,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "Matchbox",
+                    "count": 1,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Постам нужен свет. Смастери факел, и сегодня этого хватит.",
+            "DialogActive": "Тряпка и палка — больше ничего не надо.",
+            "DialogEnd": "Вот и огонёк на ночь. Держи спички.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 104,
+            "Title": "Ежедневно: обход берега",
+            "Description": "Проверь точку у берега: не высадился ли кто за ночь.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "daily",
+            "Targets": [
+                {
+                    "type": "6600 0 2900",
+                    "types": [],
+                    "questType": 7,
+                    "count": 1,
+                    "extra": "1",
+                    "ActionEvent": "",
+                    "description": "Осмотреть точку у берега",
+                    "conditions": [
+                        50,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "money",
+                    "count": 1500,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Сходи к берегу, глянь, чисто ли. Точку отметил на карте.",
+            "DialogActive": "Точка на западе, вдоль берега.",
+            "DialogEnd": "Тихо, говоришь? Хорошо. Завтра снова.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 201,
+            "Title": "Еженедельно: большая зачистка",
+            "Description": "За неделю орда разрастается. Сто пятьдесят заражённых — и район снова наш.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "weekly",
+            "Targets": [
+                {
+                    "type": "Infected",
+                    "types": [],
+                    "questType": 1,
+                    "count": 150,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Убить заражённых",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "money",
+                    "count": 25000,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "AmmoBox_762x39_20Rnd",
+                    "count": 2,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "reputation",
+                    "count": 50,
+                    "extra": "town",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Раз в неделю чистим всё подчистую. Сто пятьдесят голов — вот норма.",
+            "DialogActive": "Считай вслух, чтобы не сбиться.",
+            "DialogEnd": "Неделя отработана. Торговцы в городе о тебе уже наслышаны.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 202,
+            "Title": "Еженедельно: запасы на зиму",
+            "Description": "Склад пополняется раз в неделю. Нужны консервы: бекон и бобы.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "weekly",
+            "Targets": [
+                {
+                    "type": "TacticalBaconCan",
+                    "types": [],
+                    "questType": 2,
+                    "count": 4,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Сдать тактический бекон",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                },
+                {
+                    "type": "BakedBeansCan",
+                    "types": [],
+                    "questType": 2,
+                    "count": 4,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Сдать консервированные бобы",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "money",
+                    "count": 20000,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "VitaminBottle",
+                    "count": 2,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "reputation",
+                    "count": 30,
+                    "extra": "town",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Склад пустеет быстрее, чем кажется. Принеси консервов на неделю.",
+            "DialogActive": "Четыре бекона и четыре банки бобов. Открытые не беру.",
+            "DialogEnd": "Склад полон. Держи витамины — пригодятся.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+    "Id": 40,
+    "Title": "Странный сигнал",
+    "Description": "Рыбаки слышали крики у старого лагеря на побережье. Проверь, что там.",
+    "PreQuests": [],
+    "TimeLimit": 0,
+    "RepeatInterval": -1,
+    "Reset": "",
+    "Targets": [
+        {
+            "type": "BloodBagFull",
+            "types": [],
+            "questType": 12,
+            "count": 1,
+            "extra": "",
+            "description": "Осмотреть лагерь у берега",
+            "conditions": [-1, -1],
+            "zone": "6117 0 1925 30",
+            "zones": [],
+            "SpawnPool": ["BloodBagFull", "Battery9V", "DisinfectantSpray"],
+            "SpawnPos": "6117 0 1925",
+            "Hidden": 1,
+            "Buried": 0,
+            "BuriedLoot": []
+        }
+    ],
+    "Rewards": [
+        { "type": "money", "count": 300, "extra": "", "conditions": [0, -1] }
+    ],
+    "OrderedTargets": 0,
+    "MustSurvive": 0,
+    "RewardToMailbox": -1,
+    "Hidden": 0,
+    "AutoComplete": 1,
+    "GrantMode": 0,
+    "Grant": [
+        { "Item": "BloodBagFull", "Quest": 41 },
+        { "Item": "Battery9V", "Quest": 42 },
+        { "Item": "DisinfectantSpray", "Quest": 43 }
+    ]
+        },
+        {
+            "Id": 41,
+            "Title": "По следу крови",
+            "Description": "Кровь свежая — кого-то тащили вглубь берега. Иди по следу.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "",
+            "Targets": [
+                {
+                    "type": "6900 0 3300",
+                    "types": [],
+                    "questType": 7,
+                    "count": 1,
+                    "extra": "1",
+                    "ActionEvent": "",
+                    "description": "Пройти по кровавому следу",
+                    "conditions": [
+                        30,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "Morphine",
+                    "count": 1,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "",
+            "DialogActive": "",
+            "DialogEnd": "",
+            "RewardToMailbox": 1,
+            "Hidden": 1,
+            "AutoComplete": 1,
+            "GrantMode": 2,
+            "Grant": [
+                {
+                    "Item": "",
+                    "Quest": 50
+                }
+            ]
+        },
+        {
+            "Id": 42,
+            "Title": "Эфир молчит",
+            "Description": "Батарея от рации. Кто-то выходил на связь с высоты. Поднимись на холм.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "",
+            "Targets": [
+                {
+                    "type": "7200 0 3600",
+                    "types": [],
+                    "questType": 7,
+                    "count": 1,
+                    "extra": "1",
+                    "ActionEvent": "",
+                    "description": "Осмотреть точку связи на холме",
+                    "conditions": [
+                        35,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "Battery9V",
+                    "count": 2,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "",
+            "DialogActive": "",
+            "DialogEnd": "",
+            "RewardToMailbox": 1,
+            "Hidden": 1,
+            "AutoComplete": 1,
+            "GrantMode": 2,
+            "Grant": [
+                {
+                    "Item": "",
+                    "Quest": 50
+                }
+            ]
+        },
+        {
+  "Id": 43,
+  "Title": "Очаг заразы",
+  "Description": "Антисептик разлит не зря. Проверь заражённый вагончик у леса и забери найденные антибиотики.",
+  "PreQuests": [],
+  "TimeLimit": 0,
+  "RepeatInterval": -1,
+  "Reset": "",
+  "OrderedTargets": 0,
+  "MustSurvive": 0,
+  "RewardToMailbox": 1,
+  "Hidden": 0,
+  "AutoComplete": 1,
+  "DialogStart": "",
+  "DialogActive": "",
+  "DialogEnd": "",
+  "Targets": [
+    {
+      "type": "TetracyclineAntibiotics",
+      "types": [],
+      "questType": 12,
+      "count": 1,
+      "extra": "",
+      "ActionEvent": "",
+      "description": "Обыскать вагончик и забрать тетрациклин",
+      "conditions": [
+        -1,
+        -1
+      ],
+      "zone": "5210 221 4219 50",
+      "zones": [],
+      "clothes": [],
+      "victimClothes": [],
+      "attachments": [],
+      "weapons": [],
+      "forbiddenKillType": "",
+      "forbiddenKillTypes": [],
+      "distance": 0,
+      "distanceMax": 0,
+      "headshot": 0,
+      "effect": "",
+      "effects": [],
+      "timeWindow": "",
+      "SpawnPool": [
+        "TetracyclineAntibiotics"
+      ],
+      "SpawnPos": "",
+      "Hidden": 0,
+      "Buried": 0,
+      "BuriedLoot": [],
+      "SpawnCount": 1,
+      "AIFaction": "",
+      "AILoadout": "",
+      "AIPatrol": 0
+    }
+  ],
+  "Rewards": [
+    {
+      "type": "TetracyclineAntibiotics",
+      "count": 2,
+      "extra": "",
+      "conditions": [
+        0,
+        -1
+      ]
+    }
+  ],
+  "RewardChoices": [],
+  "BonusTargets": [],
+  "BonusRewards": [],
+  "StartItems": [],
+  "GrantMode": 2,
+  "Grant": [
+    {
+      "Item": "",
+      "Quest": 50
+    }
+  ]
+},
+        {
+            "Id": 50,
+            "Title": "Логово",
+            "Description": "Все следы ведут в одно место. Зачисти логово у леса и забери, что там прячут.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "",
+            "Targets": [
+                {
+                    "type": "Infected",
+                    "types": [],
+                    "questType": 1,
+                    "count": 8,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Зачистить логово (8 заражённых)",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "7000 0 3800 50",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [
+                        "ZmbM_HermitSkinny_Beige",
+                        "ZmbM_PatrolNormal_PautRev",
+                        "ZmbF_VillagerOld_Red"
+                    ],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 4,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "money",
+                    "count": 30000,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "AKM",
+                    "count": 1,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "Mag_AKM_30Rnd",
+                    "count": 2,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "",
+            "DialogActive": "",
+            "DialogEnd": "",
+            "RewardToMailbox": 1,
+            "Hidden": 1,
+            "AutoComplete": 1,
+            "GrantMode": 0,
+            "Grant": []
+        }
+    ]
+}

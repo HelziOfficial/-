@@ -1,0 +1,954 @@
+{
+    "_comment": "Квестовик «Медик Оля» и его задания. Пустые QuestStarts/QuestEnds значат «выдаёт и принимает всё из Quests».",
+    "Npc": {
+        "Name": "Медик  Оля",
+        "ClassName": "SurvivorF_Linda",
+        "Position": [
+            7395.5,
+            401.9700012207031,
+            9109.9501953125
+        ],
+        "Orientation": -45.099998474121097,
+        "Attachments": [
+            "WorkingBoots_Brown",
+            "Jeans_Blue",
+            "TShirt_Red",
+            "BaseballCap_Blue"
+        ],
+        "QuestStarts": [],
+        "QuestEnds": [],
+        "HideUnavailableQuests": 0,
+        "CanCancelQuest": 1,
+        "Greeting": "Руки в масле — значит, при деле. Чего надо, боец?",
+        "Portrait": ""
+    },
+    "Quests": [
+        {
+            "Id": 6,
+            "Title": "Урожай",
+            "Description": "Вырасти и сорви помидоры. Сгнившее не считается.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "",
+            "Targets": [
+                {
+                    "type": "Tomato",
+                    "types": [],
+                    "questType": 6,
+                    "count": 3,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Сорвать помидоры",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "SodaCan_Cola",
+                    "count": 2,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Земля кормит. Принеси мне спелых помидоров.",
+            "DialogActive": "Как урожай?",
+            "DialogEnd": "Хороши! Держи газировку.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 7,
+            "Title": "Разведка местности",
+            "Description": "Дойди до указанной точки и вернись живым.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "",
+            "Targets": [
+                {
+                    "type": "6600 0 2900",
+                    "types": [],
+                    "questType": 7,
+                    "count": 1,
+                    "extra": "1",
+                    "ActionEvent": "",
+                    "description": "Осмотреть точку у берега",
+                    "conditions": [
+                        50,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "Compass",
+                    "count": 1,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Проверь точку у берега. На карте отмечу.",
+            "DialogActive": "Точка на западе, вдоль берега.",
+            "DialogEnd": "Разведал — молодец. Держи компас.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 8,
+            "Title": "Полевая практика",
+            "Description": "Базовый навык выживания: накопай червей.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "",
+            "Targets": [
+                {
+                    "type": "ActionDigWorms",
+                    "types": [],
+                    "questType": 8,
+                    "count": 2,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Накопать червей",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "FishingRod",
+                    "count": 1,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Наживка — первый шаг к ужину. Накопай червей.",
+            "DialogActive": "Червей накопал?",
+            "DialogEnd": "Не побрезговал — уважаю. Держи снасть.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 9,
+            "Title": "Тайник",
+            "Description": "Оставь припасы в отмеченной зоне для своих.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "",
+            "Targets": [
+                {
+                    "type": "BakedBeansCan",
+                    "types": [],
+                    "questType": 9,
+                    "count": 2,
+                    "extra": "1",
+                    "ActionEvent": "",
+                    "description": "Оставить консервы в зоне",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "6600 0 2900 30",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "CanOpener",
+                    "count": 1,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Оставь пару консервов в зоне у берега. Наши заберут.",
+            "DialogActive": "Консервы в зоне?",
+            "DialogEnd": "Схрон принят. Держи открывашку.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 10,
+            "Title": "Испытание жаждой",
+            "Description": "Продержись на грани обезвоживания заданное время.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "",
+            "Targets": [
+                {
+                    "type": "Water",
+                    "types": [],
+                    "questType": 10,
+                    "count": 120,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Продержаться с низкой водой",
+                    "conditions": [
+                        -1,
+                        300
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "Canteen",
+                    "count": 1,
+                    "extra": "100",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Выживание — это терпеть. Продержись с низкой водой.",
+            "DialogActive": "Держишься?",
+            "DialogEnd": "Крепкий ты. Держи флягу.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 105,
+            "Title": "Ежедневно: свежий улов",
+            "Description": "Люде нужна свежая рыба к ужину. Любая сойдёт.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "daily",
+            "Targets": [
+                {
+                    "type": "",
+                    "types": [],
+                    "questType": 5,
+                    "count": 3,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Поймать рыбу",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "money",
+                    "count": 1500,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "SodaCan_Cola",
+                    "count": 1,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Налови рыбы на ужин. Три штуки — и мы сыты.",
+            "DialogActive": "Клюёт? Не торопись, река никуда не денется.",
+            "DialogEnd": "Свежая! Держи газировку.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 106,
+            "Title": "Ежедневно: наживка",
+            "Description": "Рыбакам каждый день нужна наживка. Накопай червей.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "daily",
+            "Targets": [
+                {
+                    "type": "ActionDigWorms",
+                    "types": [],
+                    "questType": 8,
+                    "count": 3,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Накопать червей",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "money",
+                    "count": 1000,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "PeachesCan",
+                    "count": 1,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Мужики с утра на реку, а червей нет. Накопай.",
+            "DialogActive": "Копай там, где земля мягкая.",
+            "DialogEnd": "Вот это наживка. Держи консервы.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 107,
+            "Title": "Ежедневно: свеча зажигания",
+            "Description": "В гараже каждый день кто-то глохнет. Принеси свечу зажигания не хуже Damaged.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "daily",
+            "Targets": [
+                {
+                    "type": "SparkPlug",
+                    "types": [],
+                    "questType": 2,
+                    "count": 1,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Сдать свечу зажигания",
+                    "conditions": [
+                        2,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "money",
+                    "count": 2500,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Опять машина не заводится. Свеча нужна, любая живая.",
+            "DialogActive": "Разбитую не тащи — не заведётся.",
+            "DialogEnd": "Заурчала! Держи за труды.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 108,
+            "Title": "Ежедневно: яблоки для ребят",
+            "Description": "В гараже весь день на ногах — ребятам нужны фрукты.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "daily",
+            "Targets": [
+                {
+                    "type": "Apple",
+                    "types": [],
+                    "questType": 2,
+                    "count": 3,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Сдать яблоки",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "money",
+                    "count": 1200,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "SodaCan_Cola",
+                    "count": 1,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Ребята с утра без еды. Принеси три яблока.",
+            "DialogActive": "Яблони у дороги, далеко ходить не надо.",
+            "DialogEnd": "Спасибо. Держи попить.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 203,
+            "Title": "Еженедельно: ремонтный набор",
+            "Description": "Раз в неделю Люда собирает машину для конвоя. Нужны аккумулятор, ремкомплект шин и свечи.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "weekly",
+            "Targets": [
+                {
+                    "type": "CarBattery",
+                    "types": [],
+                    "questType": 2,
+                    "count": 1,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Сдать автомобильный аккумулятор",
+                    "conditions": [
+                        2,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                },
+                {
+                    "type": "TireRepairKit",
+                    "types": [],
+                    "questType": 2,
+                    "count": 1,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Сдать ремкомплект шин",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                },
+                {
+                    "type": "SparkPlug",
+                    "types": [],
+                    "questType": 2,
+                    "count": 2,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Сдать свечи зажигания",
+                    "conditions": [
+                        2,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "money",
+                    "count": 25000,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "DuctTape",
+                    "count": 2,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "reputation",
+                    "count": 50,
+                    "extra": "auto",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "Конвой выходит в конце недели, а машина разута и без искры. Собери мне набор.",
+            "DialogActive": "Аккумулятор не хуже Damaged, ремкомплект шин и две свечи.",
+            "DialogEnd": "Конвой поедет. Механики в городе это запомнят.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        },
+        {
+            "Id": 204,
+            "Title": "Еженедельно: рыбный день",
+            "Description": "По выходным лагерь устраивает рыбный день. Нужен большой улов.",
+            "PreQuests": [],
+            "TimeLimit": -1,
+            "RepeatInterval": -1,
+            "Reset": "weekly",
+            "Targets": [
+                {
+                    "type": "",
+                    "types": [],
+                    "questType": 5,
+                    "count": 15,
+                    "extra": "",
+                    "ActionEvent": "",
+                    "description": "Поймать рыбу",
+                    "conditions": [
+                        -1,
+                        -1
+                    ],
+                    "zone": "",
+                    "zones": [],
+                    "clothes": [],
+                    "victimClothes": [],
+                    "attachments": [],
+                    "weapons": [],
+                    "forbiddenKillType": "",
+                    "forbiddenKillTypes": [],
+                    "distance": 0,
+                    "distanceMax": 0,
+                    "headshot": 0,
+                    "effect": "",
+                    "effects": [],
+                    "timeWindow": "",
+                    "SpawnPool": [],
+                    "SpawnPos": "",
+                    "Hidden": 0,
+                    "Buried": 0,
+                    "BuriedLoot": [],
+                    "SpawnCount": 0,
+                    "AIFaction": "",
+                    "AILoadout": "",
+                    "AIPatrol": 0
+                }
+            ],
+            "Rewards": [
+                {
+                    "type": "money",
+                    "count": 15000,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "FishingRod",
+                    "count": 1,
+                    "extra": "",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                },
+                {
+                    "type": "reputation",
+                    "count": 30,
+                    "extra": "market",
+                    "conditions": [
+                        0,
+                        -1
+                    ]
+                }
+            ],
+            "RewardChoices": [],
+            "BonusTargets": [],
+            "BonusRewards": [],
+            "StartItems": [],
+            "OrderedTargets": 0,
+            "MustSurvive": 0,
+            "DialogStart": "В выходные рыбный день. Пятнадцать рыбин — и накормим весь лагерь.",
+            "DialogActive": "Сколько уже? Не бросай на полпути.",
+            "DialogEnd": "Праздник удался! На рынке про тебя уже говорят.",
+            "RewardToMailbox": -1,
+            "Hidden": 0,
+            "AutoComplete": 0,
+            "GrantMode": 0,
+            "Grant": []
+        }
+    ]
+}

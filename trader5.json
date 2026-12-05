@@ -1,0 +1,221 @@
+{
+    "Id": "trader5",
+    "Name": "Джон Доу",
+    "Title": "",
+    "Greeting": "",
+    "ClassName": "SM_Tr_Npc_Seth",
+    "Position": [
+        156.96446228027345,
+        427.0840148925781,
+        10424.1767578125
+    ],
+    "Orientation": 54.64810562133789,
+    "Attachments": [
+        "YRTSK_COOPS_GasMask_4",
+        "YRTSK_COOPS_Gloves_1_14",
+        "YRTSK_COOPS_Cap_6",
+        "YRTSK_COOPS_Torso_4_7",
+        "YRTSK_COOPS_Pants1_11",
+        "YRTSK_COOPS_Sneakers1_2"
+    ],
+    "Sections": [
+        {
+            "Id": "ammo",
+            "Enabled": 0
+        },
+        {
+            "Id": "attach",
+            "Enabled": 0
+        },
+        {
+            "Id": "backpacks",
+            "Enabled": 0
+        },
+        {
+            "Id": "boots",
+            "Enabled": 0
+        },
+        {
+            "Id": "build",
+            "Enabled": 0
+        },
+        {
+            "Id": "explosives",
+            "Enabled": 0
+        },
+        {
+            "Id": "food",
+            "Enabled": 0
+        },
+        {
+            "Id": "gloves",
+            "Enabled": 0
+        },
+        {
+            "Id": "head",
+            "Enabled": 0
+        },
+        {
+            "Id": "optics",
+            "Enabled": 0
+        },
+        {
+            "Id": "Helmet",
+            "Enabled": 0
+        },
+        {
+            "Id": "legs",
+            "Enabled": 0
+        },
+        {
+            "Id": "mags",
+            "Enabled": 0
+        },
+        {
+            "Id": "Mashinegun_and_Grenadelauncher",
+            "Enabled": 0
+        },
+        {
+            "Id": "mask ahd glasses",
+            "Enabled": 0
+        },
+        {
+            "Id": "melee",
+            "Enabled": 0
+        },
+        {
+            "Id": "nbc",
+            "Enabled": 0
+        },
+        {
+            "Id": "pistols",
+            "Enabled": 0
+        },
+        {
+            "Id": "rifles",
+            "Enabled": 0
+        },
+        {
+            "Id": "shotguns",
+            "Enabled": 0
+        },
+        {
+            "Id": "smg",
+            "Enabled": 0
+        },
+        {
+            "Id": "sniper",
+            "Enabled": 0
+        },
+        {
+            "Id": "parts",
+            "Enabled": 0
+        },
+        {
+            "Id": "tools",
+            "Enabled": 0
+        },
+        {
+            "Id": "tops",
+            "Enabled": 0
+        },
+        {
+            "Id": "vest",
+            "Enabled": 0
+        },
+        {
+            "Id": "med",
+            "Enabled": 0
+        },
+        {
+            "Id": "vehicles",
+            "Enabled": 0
+        },
+        {
+            "Id": "dishes",
+            "Enabled": 0
+        },
+        {
+            "Id": "fishing",
+            "Enabled": 0
+        },
+        {
+            "Id": "for_fishing",
+            "Enabled": 0
+        },
+        {
+            "Id": "drug",
+            "Enabled": 0
+        },
+        {
+            "Id": "hunting",
+            "Enabled": 0
+        },
+        {
+            "Id": "parts_of_mutants",
+            "Enabled": 1
+        },
+        {
+            "Id": "ore",
+            "Enabled": 1
+        },
+        {
+            "Id": "mask_and_glasses",
+            "Enabled": 0
+        },
+        {
+            "Id": "headgear_extra",
+            "Enabled": 0
+        },
+        {
+            "Id": "ghillie",
+            "Enabled": 0
+        },
+        {
+            "Id": "belts",
+            "Enabled": 0
+        },
+        {
+            "Id": "pc_parts",
+            "Enabled": 1
+        },
+        {
+            "Id": "nvg",
+            "Enabled": 0
+        },
+        {
+            "Id": "book",
+            "Enabled": 1
+        }
+    ],
+    "BuyMult": 1.0,
+    "SellMult": 1.0,
+    "Faction": "",
+    "Currency": "",
+    "VehicleSpawn": [],
+    "VehicleSpawnOrientation": 0.0,
+    "BoatSpawn": [],
+    "BoatSpawnOrientation": 0.0,
+    "Bank": 1,
+    "BankOnly": 0,
+    "BuyPay": 0,
+    "SellPay": 0,
+    "P2P": 0,
+    "Repair": 0,
+    "RepairMult": 1.0,
+    "Orders": 1,
+    "BlackMarket": 0,
+    "MarketSize": 12,
+    "MarketBuyMult": 1.350000023841858,
+    "MarketSellMult": 1.2999999523162842,
+    "MarketMove": 0,
+    "MarketSpots": [],
+    "IgnoreRep": 0,
+    "CleanupRadius": 0.0,
+    "Body": "",
+    "Bind": 0,
+    "ActionText": "",
+    "UseDistance": 0.0,
+    "TagHeight": 0.0,
+    "Points": []
+}

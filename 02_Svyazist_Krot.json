@@ -1,0 +1,196 @@
+{
+  "_comment": "КВЕСТОВИК №1 (Индекс 0 для досок). В Position укажите [X, Y, Z] места, где стоит NPC (удобнее выставить через админ-панель кнопкой 'Поставить здесь'). В Attachments — одежда NPC.",
+  "Npc": {
+    "Name": "Связист «Крот»",
+    "ClassName": "SurvivorM_Boris",
+    "Position": [7207.52001953125,253.02999877929688, 6938.0498046875],
+    "Orientation": 115.19999694824219,
+    "Attachments": [
+      "GorkaEJacket_Summer",
+      "GorkaPants_Summer",
+      "MilitaryBoots_Black",
+      "BoonieHat_Olive",
+      "SmershVest"
+    ],
+    "QuestStarts": [20001, 20002, 20003],
+    "QuestEnds": [20001, 20002, 20003],
+    "HideUnavailableQuests": 0,
+    "CanCancelQuest": 1,
+    "Greeting": "Тс-с! Не шуми у антенны. Слышишь этот треск? Каждую ночь кто-то стучит шифром с закрытой военной волны...",
+    "Portrait": ""
+  },
+  "Quests": [
+    {
+      "_comment": "ГЛАВА 1. Механики: DELIVER (questType 2 - принести и отдать предметы) + RECON (questType 7 - дойти до точки). В RECON поле type — это координаты 'X Y Z', а conditions[0] — радиус в метрах.",
+      "Id": 20001,
+      "Title": "Глава 1. Мёртвый эфир",
+      "Description": "Генератор «Крота» выдохся на середине перехвата. Принеси ему автомобильный аккумулятор и моток проволоки (не хуже Worn), а затем поднимись на радиовышку Зелёной Горы, чтобы проверить прохождение сигнала.",
+      "PreQuests": [],
+      "TimeLimit": 0,
+      "RepeatInterval": -1,
+      "Reset": "",
+      "OrderedTargets": 0,
+      "MustSurvive": 0,
+      "RewardToMailbox": -1,
+      "Hidden": 0,
+      "AutoComplete": 0,
+      "DialogStart": "Передатчик на последнем издыхании! Тащи аккумулятор и проволоку, и сбегай к вышке — проверим, не глушат ли нас.",
+      "DialogActive": "Без питания и проверки вышки мы этот сигнал упустим. Поторопись.",
+      "DialogEnd": "Есть контакт! Частота ожила. Держи оплату, но это только начало.",
+      "Targets": [
+        {
+          "_comment": "Цель 1: Принести CarBattery. conditions: [1, 20] означает состояние не хуже Worn (1) и заряд не менее 20%.",
+          "type": "CarBattery",
+          "questType": 2,
+          "count": 1,
+          "extra": "",
+          "description": "Принести автомобильный аккумулятор (от 20% заряда)",
+          "conditions": [1, 20]
+        },
+        {
+          "_comment": "Цель 2: Принести проволоку MetalWire.",
+          "type": "MetalWire",
+          "questType": 2,
+          "count": 1,
+          "extra": "",
+          "description": "Принести моток проволоки",
+          "conditions": [1, -1]
+        },
+        {
+          "_comment": "Цель 3: Разведка (RECON). ЗАМЕНИТЕ '3710 402 6010' на свои координаты вышки 'X Y Z'. conditions: [25] — радиус 25 метров. extra: '1' открывает точку на карте.",
+          "type": "3710 402 6010",
+          "questType": 7,
+          "count": 1,
+          "extra": "1",
+          "description": "Подняться к подножию радиовышки",
+          "conditions": [25]
+        }
+      ],
+      "Rewards": [
+        {
+          "_comment": "НАГРАДА ДЕНЬГАМИ: type='money', count — сумма в валюте из Settings.json.",
+          "type": "money",
+          "count": 500,
+          "extra": "",
+          "conditions": [0, -1]
+        },
+        {
+          "_comment": "НАГРАДА ПРЕДМЕТОМ: type — класснейм, count — сколько штук выдать, conditions[0]=0 (новый предмет Pristine).",
+          "type": "PersonalRadio",
+          "count": 1,
+          "extra": "",
+          "conditions": [0, -1]
+        },
+        {
+          "type": "Battery9V",
+          "count": 2,
+          "extra": "",
+          "conditions": [0, -1]
+        }
+      ]
+    },
+    {
+      "_comment": "ГЛАВА 2. Механики: StartItems (выдача предмета при старте), MARK_OBJECT (questType 13 - пометить объект инструментом в зоне) и MustSurvive=1 (смерть проваливает квест).",
+      "Id": 20002,
+      "Title": "Глава 2. Триангуляция",
+      "Description": "Чтобы вычислить источник сигнала, нужно сделать засечки с двух старых ориентиров. Крот выдаст тебе бинокль. Найди синие бочки-ретрансляторы в двух точках, пометь их и вернись живым.",
+      "PreQuests": [20001],
+      "TimeLimit": 2400,
+      "RepeatInterval": -1,
+      "Reset": "",
+      "OrderedTargets": 1,
+      "MustSurvive": 1,
+      "RewardToMailbox": -1,
+      "Hidden": 0,
+      "AutoComplete": 0,
+      "DialogStart": "Одной вышки мало, нужен треугольник. Держи бинокль. Обойди две точки по порядку, сделай засечки у ориентиров и смотри не сдохни по дороге!",
+      "DialogActive": "Сделал засечки? Сначала северная точка, потом южная!",
+      "DialogEnd": "Отлично! Пересечение лучей бьёт ровно в квадрат старой лесопилки. Именно там пропал мой прошлый курьер...",
+      "StartItems": [
+        {
+          "_comment": "ПРЕДМЕТ ПРИ ВЗЯТИИ КВЕСТА: выдаётся 1 раз при принятии.",
+          "type": "Binoculars",
+          "count": 1,
+          "extra": "",
+          "conditions": [0, -1]
+        }
+      ],
+      "Targets": [
+        {
+          "_comment": "ЗАМЕНИТЕ zone '3950 0 6300 35' на свои координаты 'X Y Z Радиус'. Когда игрок войдет в зону, мод сам заспавнит Barrel_Blue. Пометить нужно предметом из поля extra (Binoculars).",
+          "type": "Barrel_Blue",
+          "questType": 13,
+          "count": 1,
+          "extra": "Binoculars",
+          "description": "Пометить биноклем первый ориентир (северная точка)",
+          "conditions": [-1, -1],
+          "zone": "3950 0 6300 35",
+          "SpawnPool": ["Barrel_Blue"]
+        },
+        {
+          "_comment": "Вторая точка пометки. Из-за OrderedTargets=1 она засчитается только после первой.",
+          "type": "Barrel_Blue",
+          "questType": 13,
+          "count": 1,
+          "extra": "Binoculars",
+          "description": "Пометить биноклем второй ориентир (южная точка)",
+          "conditions": [-1, -1],
+          "zone": "3450 0 5650 35",
+          "SpawnPool": ["Barrel_Blue"]
+        }
+      ],
+      "Rewards": [
+        { "type": "money", "count": 800, "extra": "", "conditions": [0, -1] },
+        { "type": "Morphine", "count": 1, "extra": "", "conditions": [0, -1] },
+        { "type": "BandageDressing", "count": 2, "extra": "", "conditions": [0, -1] }
+      ]
+    },
+    {
+      "_comment": "ГЛАВА 3. Механики: TRIGGER_FIND (questType 12 - закопанный тайник Buried=1) + автоматическая выдача следующего квеста через Grant (GrantMode=2 выдаст квест 20004 сразу при сдаче).",
+      "Id": 20003,
+      "Title": "Глава 3. Пропавший связной",
+      "Description": "Пеленг привёл в лесной квадрат, где оборвалась связь с курьером «Крота». Возьми лопату, обыщи поляну, откопай экстренный схрон курьера и забери его компас.",
+      "PreQuests": [20002],
+      "TimeLimit": 0,
+      "RepeatInterval": -1,
+      "Reset": "",
+      "OrderedTargets": 0,
+      "MustSurvive": 0,
+      "RewardToMailbox": -1,
+      "Hidden": 0,
+      "AutoComplete": 0,
+      "DialogStart": "В том квадрате мой человек закопал контейнер перед тем, как его накрыли. Возьми лопату, найди свежую землю и принеси его личный компас.",
+      "DialogActive": "Ищи земляной схрон в указанном радиусе. Без лопаты или кирки не откопаешь.",
+      "DialogEnd": "Кровь на крышке... А под стеклом компаса записка: «Конвой разбит. Дешифратор у Доктора Велеса, но его клинику осадили заражённые вояки». Беги к Велесу!",
+      "StartItems": [
+        { "type": "FieldShovel", "count": 1, "extra": "", "conditions": [0, -1] }
+      ],
+      "Targets": [
+        {
+          "_comment": "ЗАМЕНИТЕ zone '4120 0 5890 30' на лесную поляну (нужна земляная поверхность, чтобы создался UndergroundStash). В BuriedLoot — бонусный лут внутри тайника.",
+          "type": "OrienteeringCompass",
+          "questType": 12,
+          "count": 1,
+          "extra": "",
+          "description": "Найти и откопать схрон курьера в лесу",
+          "conditions": [-1, -1],
+          "zone": "4120 0 5890 30",
+          "SpawnPool": ["OrienteeringCompass"],
+          "Buried": 1,
+          "BuriedLoot": ["AmmoBox_545x39_20Rnd", "TacticalBaconCan", "Epinephrine"]
+        }
+      ],
+      "Rewards": [
+        { "type": "money", "count": 1000, "extra": "", "conditions": [0, -1] }
+      ],
+      "GrantMode": 2,
+      "Grant": [
+        {
+          "_comment": "Как только игрок сдаст квест 20003 Кроту, ему АВТОМАТИЧЕСКИ выдастся скрытый квест 20004 (переход к Доктору Велесу).",
+          "Item": "",
+          "Quest": 20004
+        }
+      ]
+    }
+  ]
+}
